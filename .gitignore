@@ -1,0 +1,6 @@
+# Vs Code
+.vscode/*
+
+# enviroment variable files
+.env
+
